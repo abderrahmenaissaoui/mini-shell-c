@@ -1,0 +1,11 @@
+# Build artifacts
+/minishell
+*.o
+/core
+/core.*
+
+# Local editor files
+.vscode/
+.idea/
+*.swp
+.DS_Store
